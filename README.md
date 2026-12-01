@@ -2,7 +2,7 @@
 
 ![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Souhaila%20Belaidi&fontSize=50&animation=fadeIn)
 
-<img src="https://wsrv.nl/?url=raw.githubusercontent.com/souhailabelaidi/souhailabelaidi/35b0e52a8ab5f8632d1dbecc8b81a99feb6091f3/photo.jpg&w=160&h=160&fit=cover&mask=circle" width="160" height="160" alt="Souhaila Belaidi" />
+
 
 # 👋 Hi, I'm Souhaila BELAIDI
 
