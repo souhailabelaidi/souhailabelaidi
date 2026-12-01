@@ -2,6 +2,8 @@
 
 ![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Souhaila%20Belaidi&fontSize=50&animation=fadeIn)
 
+<img src="https://wsrv.nl/?url=github.com/souhailabelaidi.png&w=160&h=160&fit=cover&mask=circle" width="160" height="160" alt="Souhaila Belaidi" />
+
 # 👋 Hi, I'm Souhaila BELAIDI
 
 ### 🤖 AI Engineering Student | Process Automation • Generative AI • RAG • AI Agents
