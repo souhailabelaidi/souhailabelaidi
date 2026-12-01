@@ -2,7 +2,7 @@
 
 ![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Souhaila%20Belaidi&fontSize=50&animation=fadeIn)
 
-<img src="https://wsrv.nl/?url=raw.githubusercontent.com/souhailabelaidi/photo.jpg&w=160&h=160&fit=cover&mask=circle" width="160" height="160" alt="Souhaila Belaidi" />
+<img src="https://wsrv.nl/?url=raw.githubusercontent.com/souhailabelaidi/souhailabelaidi/35b0e52a8ab5f8632d1dbecc8b81a99feb6091f3/photo.jpg&w=160&h=160&fit=cover&mask=circle" width="160" height="160" alt="Souhaila Belaidi" />
 
 # 👋 Hi, I'm Souhaila BELAIDI
 
@@ -31,58 +31,58 @@ Pragmatic approach: start from the business need, prototype, measure the gains, 
 
 ### 🧠 Generative AI & AI Agents
 
-![LLMs](https://img.shields.io/badge/LLMs-8A2BE2?style=flat)
-![RAG](https://img.shields.io/badge/RAG-00A67E?style=flat)
-![AI Agents](https://img.shields.io/badge/AI_Agents-0A66C2?style=flat)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat)
-![Embeddings](https://img.shields.io/badge/Embeddings-FF9D00?style=flat&logo=huggingface&logoColor=black)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-5C3EE8?style=flat)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat)
+[![LLMs](https://img.shields.io/badge/LLMs-8A2BE2?style=flat)](https://en.wikipedia.org/wiki/Large_language_model)
+[![RAG](https://img.shields.io/badge/RAG-00A67E?style=flat)](https://en.wikipedia.org/wiki/Retrieval-augmented_generation)
+[![AI Agents](https://img.shields.io/badge/AI_Agents-0A66C2?style=flat)](https://en.wikipedia.org/wiki/Intelligent_agent)
+[![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)](https://python.langchain.com/docs/introduction/)
+[![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)](https://langchain-ai.github.io/langgraph/)
+[![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat)](https://docs.trychroma.com/)
+[![Embeddings](https://img.shields.io/badge/Embeddings-FF9D00?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/blog/getting-started-with-embeddings)
+[![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-5C3EE8?style=flat)](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview)
+[![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)](https://platform.openai.com/docs)
+[![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white)](https://ai.google.dev/gemini-api/docs)
+[![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)](https://docs.claude.com)
+[![Groq](https://img.shields.io/badge/Groq-F55036?style=flat)](https://console.groq.com/docs)
 
 ### 📄 Document AI & Machine Learning
 
-![OCR](https://img.shields.io/badge/OCR-FF6F00?style=flat)
-![Tesseract](https://img.shields.io/badge/Tesseract-3C873A?style=flat)
-![EasyOCR](https://img.shields.io/badge/EasyOCR-0A66C2?style=flat)
-![Vision-Language Models](https://img.shields.io/badge/Vision--Language_Models-5C3EE8?style=flat)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
-![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat&logo=spacy&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=flat)
+[![OCR](https://img.shields.io/badge/OCR-FF6F00?style=flat)](https://en.wikipedia.org/wiki/Optical_character_recognition)
+[![Tesseract](https://img.shields.io/badge/Tesseract-3C873A?style=flat)](https://github.com/tesseract-ocr/tesseract)
+[![EasyOCR](https://img.shields.io/badge/EasyOCR-0A66C2?style=flat)](https://github.com/JaidedAI/EasyOCR)
+[![Vision-Language Models](https://img.shields.io/badge/Vision--Language_Models-5C3EE8?style=flat)](https://huggingface.co/blog/vlms)
+[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/stable/user_guide.html)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
+[![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)](https://keras.io/)
+[![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat&logo=spacy&logoColor=white)](https://spacy.io/usage)
+[![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=flat)](https://www.nltk.org/)
 
 ### 📊 Automation & Data
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=databricks&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://docs.python.org/3/)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)](https://pandas.pydata.org/docs/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)](https://numpy.org/doc/)
+[![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=databricks&logoColor=white)](https://en.wikipedia.org/wiki/SQL)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)](https://www.postgresql.org/docs/)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)](https://dev.mysql.com/doc/)
+[![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)](https://www.sqlite.org/docs.html)
 
 ### ⚙️ Backend, Web & Mobile
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat)](https://restfulapi.net/)
+[![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev/learn)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)](https://docs.docker.com/)
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)](https://docs.flutter.dev/)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)](https://dart.dev/language)
 
 ### 🔧 Tools & Methods
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=flat)
-![Kanban](https://img.shields.io/badge/Kanban-0052CC?style=flat)
+[![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)](https://git-scm.com/doc)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://docs.github.com/)
+[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/docs)
+[![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)](https://jupyter.org/documentation)
+[![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=flat)](https://scrumguides.org/)
+[![Kanban](https://img.shields.io/badge/Kanban-0052CC?style=flat)](https://www.atlassian.com/agile/kanban)
 
 ### 🔐 Security & Governance
 Prompt-injection detection · LLM safety · GDPR awareness · human-in-the-loop on AI outputs
